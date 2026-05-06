@@ -3,10 +3,10 @@
 I am a **Data Analyst** with a background in Software Engineering. I bridge the gap between technical data infrastructure and actionable business insights.
 
 ### 📊 Data Analytics & Business Intelligence
-* **Product Insights:** Proficient in analyzing unit economics (**LTV, CAC, Retention**) and conversion funnels.
-* **Interactive Dashboards:** Expert in **Power BI** (Advanced **DAX**, Star Schema modeling, UI/UX for reports).
+* **Interactive Dashboards:** Hands-on experience with **Power BI** (Basic **DAX**, Star Schema modeling, UI/UX for reports).
 * **Technical Foundation:** Solid experience with **SQL (PostgreSQL)**, **Python (Pandas, NumPy)**, and **AWS** infrastructure (S3, Redshift..).
 * **Data Engineering:** Understanding of **DWH concepts** (3NF, Snowflake, SCD Type 2) to ensure data quality.
+* **Product Insights:** Сurrently delving into the analysis unit economics (**LTV, CAC, Retention** etc.) and conversion funnels.
 
 ### 🛠️ Tech Stack
 ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=microsoftpowerbi&logoColor=black)
