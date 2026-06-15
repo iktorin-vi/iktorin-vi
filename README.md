@@ -4,7 +4,7 @@ I am a **Data Analyst** with a background in Software Engineering. I bridge the 
 
 ### 📊 Data Analytics & Business Intelligence
 * **Interactive Dashboards:** Hands-on experience with **Power BI** (Basic **DAX**, Star Schema modeling, UI/UX for reports).
-* **Technical Foundation:** Solid experience with **SQL (PostgreSQL)**, **Python (Pandas, NumPy)**, and **AWS** infrastructure (S3, Redshift..).
+* **Technical Foundation:** Experience with **SQL (PostgreSQL)**, **Python (Pandas, NumPy)**, and **AWS** infrastructure (S3, Redshift..).
 * **Data Engineering:** Understanding of **DWH concepts** (3NF, Snowflake, SCD Type 2) to ensure data quality.
 * **Product Insights:** Сurrently delving into the analysis unit economics (**LTV, CAC, Retention** etc.) and conversion funnels.
 
